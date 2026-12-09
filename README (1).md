@@ -95,4 +95,3 @@ Power BI Desktop · Power Query · DAX · Data Modeling · Dashboard Design · D
 
 **Mohammad Asrafuzzaman Yazdani Razu**
 M.A. International Management & Information Systems, South Westphalia University of Applied Sciences
-LinkedIn: *add your link* · GitHub: *add your link*
